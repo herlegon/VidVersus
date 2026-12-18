@@ -4,11 +4,13 @@ pip install -r requirements.txt
 python vidversus.py a.mxf b.mxf c.mxf
 """
 import argparse
+import os
 import signal
 import sys
 from pathlib import Path
 
 from PySide6.QtWidgets import QApplication
+from PySide6.QtGui import QIcon
 
 from app.config import MAX_VIDEOS
 from app.main_window import MainWindow
@@ -41,7 +43,21 @@ def parse_args() -> list[Path]:
 
 def main() -> int:
     paths = parse_args()
+
+    # Set Windows AppUserModelID
+    if os.name == 'nt':
+        import ctypes
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("herlegon.vidversus.0.1.0")
+
+    QApplication.setStyle("Fusion")
     app = QApplication(sys.argv[:1])
+    app.setApplicationName("VidVersus")
+    app.setApplicationDisplayName("VidVersus")
+    app.setOrganizationName("Herlegon")
+    app.setOrganizationDomain("herlegon.vidversus")
+    icon_path = Path(__file__).resolve().parent / "icons" / "VidVersus.svg"
+    app.setWindowIcon(QIcon(str(icon_path)))
+
     app.setStyleSheet(load_stylesheet())
     # Ctrl+C closes the window normally, so that preferences are saved
     signal.signal(signal.SIGINT, lambda *_: app.closeAllWindows())
