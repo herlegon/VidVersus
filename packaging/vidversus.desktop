@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+
+Name=VidVersus
+Comment=Quickly and easily compare videos
+Categories=AudioVideo;Player;
+
+Icon=VidVersus
+Exec=VidVersus
+Terminal=false

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.herlegon.vidversus</id>
+
+  <name>VidVersus</name>
+  <summary>Quickly and easily compare videos</summary>
+
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+
+  <description>
+    <p>
+      VidVersus is a lightweight, user-friendly utility designed to rapidly compare and analyze the visual quality of videos without the overhead of professional video editing suites
+    </p>
+    <p>
+      Whether you are evaluating upscaling technologies, analyzing compression artifacts, or reviewing visual assets, VidVersus provides intuitive tools to spot the finest graphical differences at a glance.
+    </p>
+  </description>
+
+  <launchable type="desktop-id">io.github.herlegon.vidversus.desktop</launchable>
+
+  <url type="homepage">https://github.com/herlegon/VidVersus</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/herlegon/VidVersus/refs/heads/main/assets/vidversus.png</image>
+    </screenshot>
+  </screenshots>
+
+	<provides>
+		<id>io.github.herlegon.vidversus.desktop</id>
+	</provides>
+
+</component>

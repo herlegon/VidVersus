@@ -1,0 +1,3 @@
+av
+PySide6
+numpy

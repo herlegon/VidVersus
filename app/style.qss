@@ -1,0 +1,17 @@
+QWidget { background: $BGD; color: $FONT; font-family: Inter; font-size: 13px; }
+QPushButton, QComboBox { background: $FIELD_BGD; border: 1px solid $TRACK; border-radius: 8px; padding: 5px 12px; }
+QPushButton:hover, QComboBox:hover { background: $HOVER; border-color: $ACCENT; }
+QPushButton:pressed { background: $PRESSED; }
+QMenu { background: $FIELD_BGD; border: 1px solid $TRACK; }
+QMenu::item { padding: 6px 24px; }
+QMenu::item:selected { background: $ACCENT; }
+QComboBox QAbstractItemView { selection-background-color: $ACCENT; }
+QPushButton:checked { background: $ACCENT; border-color: $ACCENT; color: #fff; }
+QPushButton#readout { background: $BGD; border: 1px solid transparent; border-radius: 6px; padding: 2px 8px; text-align: left; }
+QPushButton#readout:checked { background: $BGD; border-color: $BORDER_CHECKED; color: $FONT; }
+QLabel#historyTip { background: $FIELD_BGD; border: 1px solid $TRACK; padding: 6px 10px; }
+QPushButton#tab { background: transparent; border: none; border-bottom: 2px solid transparent; border-radius: 0; padding: 10px 14px; }
+QPushButton#tab:checked { color: $ACCENT; border-bottom-color: $ACCENT; }
+QPushButton#add { background: $STRONG; color: #fff; border: none; padding: 8px 18px; }
+QPushButton#add:hover { background: $STRONG_HOVER; }
+QToolTip { background: $FIELD_BGD; color: $FONT; border: 1px solid $TRACK; }

@@ -1,0 +1,9 @@
+[project]
+name = "VidVersus"
+dynamic = ["version"]
+
+[tool.setuptools.dynamic]
+version = {attr = "app.__version__"}
+
+[tool.ruff]
+exclude = ["*"]
